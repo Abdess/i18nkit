@@ -128,7 +128,7 @@ function loadAndValidateReport(reportPath) {
     }
     return report;
   } catch (err) {
-    throw new Error(`Cannot parse report: ${err.message}`);
+    throw new Error(`Cannot parse report: ${err.message}`, { cause: err });
   }
 }
 
