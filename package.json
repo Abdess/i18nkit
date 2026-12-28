@@ -101,7 +101,7 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@types/node": "^25.0.6",
-    "clean-jsdoc-theme": "^4.3.0",
+    "clean-jsdoc-theme": "^5.5.1",
     "eslint": "^10.1.0",
     "globals": "^17.4.0",
     "husky": "^9.1.7",
